@@ -1,0 +1,5 @@
+# 그림으로 보는 시험 용어 (TNK스튜디오)
+> 자격증 시험 용어를 뜻과 쉬운 예로 정리한 모음. 시험 포인트·그림은 유페이퍼 전자책에 있음.
+
+- [사회복지사 1급 용어 624개](https://tnkstudiokr.github.io/welfare/index.html): 사회복지사 1급 시험 3과목 8영역 용어를 그림과 쉬운 예로 먼저 보는 용어집 · 책: https://tnkstudiokr.upaper.kr/content/1234021
+- [생명·손해보험설계사 시험 용어 585개](https://tnkstudiokr.github.io/insurance/index.html): 보험설계사 자격시험 강의 전에 미리 보는 생명·손해보험 용어집 · 책: https://tnkstudiokr.upaper.kr/content/1232890
